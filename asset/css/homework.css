@@ -1,0 +1,411 @@
+img{
+    max-width: 100%;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+header{
+  background-color:#FBF5F1;
+}
+
+.navbar .navbar-toggler{
+    font-size: 14px;
+    width: 45px;
+    border: none;
+}
+header nav ul{
+    gap:28px;
+}
+
+header nav .sign{
+    gap:22px;
+}
+
+header #first-section{
+ height: calc(100vh - 56px);
+}
+
+header #first-section p{
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+ header #first-section .button-section{
+    width: 30%;
+    font-size: 12px;
+} 
+
+.box{
+   background-color:#FBF5F1;
+   position: relative;
+   z-index: 0;
+}
+.box::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    right:0;
+    bottom: 0;
+    height: 50%;
+    background-color: #fff;
+    z-index: -1;
+}
+
+.box .options{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap:28px;
+    background-color: #DDC7BB;
+    padding: 20px;
+    border-radius: 17px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transform: translateY(-24px);
+}
+
+ .custom-select { 
+  /* إخفاء السهم الافتراضي */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: none;
+  padding-right: 2.5rem; /* مساحة إضافية للأيقونة */
+ }  
+
+
+ .box .form img{
+    width: 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 15px;
+    pointer-events: none; /*لمنع الأيقونة من تعطيل النقرات مشان حتى لما اضغط عالأيقونة تظهر القائمة*/
+     cursor: pointer; 
+
+}  
+
+
+
+
+/* -----------القسم الثاني------- */
+#section-two{
+    padding: 80px 0;
+}
+
+#section-two img{
+    width: 400px;
+    border-radius: 13px;
+}
+
+#section-two p{
+    font-size: 15px;
+    margin-top: 25px;
+    color: #4F3527;
+}
+
+#section-two .content-two .item {
+    color: #4F3527;
+}
+
+
+#section-two .content-two .item p{
+    font-size: 12px;
+}
+
+/* ----------القسم الثالث--------- */
+#section-three{
+    padding: 60px 0;
+}
+
+#section-three .title p{
+    color:#4F3527;
+    font-size: 14px;
+}
+
+#section-three .total-card{
+    background-color: #DDC7BB;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+#section-three .total-card .content-img{
+    width:45px;
+    height: 45px;
+    background-color: #FBF5F1;
+    border-radius: 12px;
+    margin-bottom: 14px;
+
+}
+
+
+#section-three .total-card img{
+    width: 25px;
+}
+
+#section-three .total-card h4{
+    font-size: 14px;
+}
+
+#section-three .total-card p{
+    font-size:12px ;
+}
+
+/* --------القسم الرابع------- */
+
+#section-four{
+    padding: 40px 0;
+}
+
+
+#section-four .title{
+    margin-bottom: 50px;
+}
+
+#section-four .total-card{
+    background-color: #DDC7BB;
+    border-radius: 17px;
+    overflow: hidden;
+}
+
+#section-four .total-card .basic-img{
+    width: 100%;
+    object-fit: cover;
+}
+
+
+#section-four .total-card .content-card{
+    padding: 12px;
+}
+
+#section-four .total-card .location{
+    gap:11px;
+    margin-bottom: 12px;
+}
+
+#section-four .total-card .content-card .room{
+    margin-bottom: 23px;
+    font-size: 13px;
+    gap: 49px;
+}
+
+#section-four .total-card .content-card .room .room-content , #section-four .total-card .content-card .room .space {
+    gap:10px
+}
+
+#section-four .total-card .content-card button{
+    font-size: 12px;
+}
+
+/* ------------القسم الخامس---------- */
+#section-five{
+    padding: 70px 0;
+    padding-bottom: 100px;
+    background-color:#FBF5F1 ;
+}
+
+#section-five .title{
+    margin-bottom: 30px;
+}
+.next , .prev{
+    width:40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #2B1B12;
+    position: absolute;
+    bottom: -65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 7; /*هامة*/
+}
+
+.next {
+    right: 395px;;
+}
+
+.prev{
+    left:435px;
+}
+
+ .prev span,
+ .next span {
+     width: 40%;
+     height: 40%;
+     display: block;
+     /* background: red; */
+     border-top: 3px solid #fff;
+     border-right: 3px solid #fff;
+     transform: rotate(45deg);
+ }
+
+ .prev span {
+     transform: rotate(225deg);
+ }
+#section-five .total-card{
+    background-color: #DDC7BB;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#section-five .total-card .content-card{
+    padding: 24px 26px;
+}
+
+#section-five .total-card .content-card img{
+    border-radius: 50%;
+}
+
+#section-five .total-card .content-card .user-details{
+    font-size: 12px;
+}
+
+#section-five .total-card .content-card .star {
+    border-radius: 3px;
+    padding: 3px;
+}
+
+#section-five .total-card .content-card .par{
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+/* -----------القسم السادس-------- */
+#section-six{
+    padding: 60px 0;
+}
+
+#section-six .title{
+    margin-bottom: 20px;
+}
+
+#section-six .title h2{
+    margin-bottom: 20px;
+}
+
+
+#section-six .title .questions{
+    font-size: 13px;
+    gap:60px;
+}
+
+#section-six .title .questions img{
+    width: 20px;
+
+}
+
+#section-six form{
+    gap:13px
+}
+
+#section-six form input{
+    background-color: #DDC7BB;
+    border: none;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+/* -----------footer------ */
+footer{
+    padding: 60px 0;
+    background-color: #DDC7BB;
+}
+footer p{
+    font-size: 13px;
+    color: #4F3527;
+}
+
+footer h6{
+    margin-bottom: 12px;
+}
+
+footer ul{
+    padding-left: 0;
+    font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    gap:12px;
+}
+
+footer ul li a{
+    color: #4F3527;
+
+}
+/* ------------responsive------- */
+
+@media(max-width:992px){
+    #section-two{
+        text-align: center;
+    }
+
+    #section-two img{
+        margin-bottom: 20px;
+    }
+
+    #section-four .total-card{
+        width: 400px;
+        margin: auto;
+      
+    }
+
+    #section-six form{
+        width: 300px;
+    margin: auto;
+    }
+}
+
+@media(max-width:768px){
+    #first-section{
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    #section-two{
+        padding-bottom: 30px;
+    }
+
+        #section-two p{
+            margin-bottom: 20px;
+        }
+
+        #section-six form input {
+            padding: 10px;
+        }
+
+        #section-five .content-img img{
+            width: 100%;
+            object-fit: cover;
+        }
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
